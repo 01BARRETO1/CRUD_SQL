@@ -9,6 +9,8 @@ import { initDatabase } from './src/database/db';
 import ListaScreen from './src/screens/ListaScreen';
 import FormularioScreen from './src/screens/FormularioScreen';
 
+
+
 const Stack = createNativeStackNavigator()
 
 export default function App() {
@@ -43,7 +45,7 @@ export default function App() {
           />
 
           <Stack.Screen
-            name='Formulario'
+            name='NuevoSabor'
             component={FormularioScreen}
             options={{ title: "Registrar" }}
           />
