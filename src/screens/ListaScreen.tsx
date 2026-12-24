@@ -58,7 +58,7 @@ export default function ListaScreen({ navigation }: any) {
                         />
                         <View>
                             <Text>{item.titulo}</Text>
-                            <Text>{item.calificacion}</Text>
+                            <Text>{item.calificacion}/10</Text>
                             <Text>{item.comentarios}</Text>
                             <Text>{item.fecha}</Text>
                         </View>
